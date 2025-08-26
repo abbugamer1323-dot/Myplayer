@@ -3,7 +3,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // WordPress field se embed code nikalna
   var embedField = document.querySelector(".player-iframe-code"); 
-  var embedCode = embedField ? embedField.innerText.trim() : "";
+  var embedCode = embedField ? embedField.innerHTML.trim() : "";
 
   if (embedCode !== "") {
     // Agar embed code mila (YouTube / Vimeo / iframe etc.)
